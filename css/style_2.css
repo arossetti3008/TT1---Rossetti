@@ -1,0 +1,138 @@
+*{
+    padding: 0;
+    margin: 0;
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+
+body{
+background-repeat: no-repeat;
+background-size:cover;
+background: linear-gradient(-45deg,rgba(182, 240, 187, 1) 0%, rgba(250, 250, 250, 1) 50%, rgba(155, 180, 250, 1) 100%);
+}
+
+h1, h2, h3, h4{
+    color:whitesmoke;
+    filter:drop-shadow(0px 0px 4px rgb(12, 40, 71))
+
+}
+
+.grid-contenedor{
+display: grid;
+min-height: 100vh;
+grid-template-areas: "head head head"
+                     "menu main main"
+                     "pie pie pie";
+grid-template-columns: 1fr 3fr 3fr;
+grid-template-rows: auto 4fr auto;
+
+}
+
+.header{
+    display: flex;
+    grid-area: head;
+    background-color: rgba(10, 102, 255, 0.5);
+    align-items: center;
+}
+.grid-contenedor .grid-item .img-logo{
+    position: absolute;
+    z-index: 10;
+    width: 170px;
+    top: -4px;
+    left: 10px;
+    filter:drop-shadow(9px 4px 7px rgb(11, 15, 77))
+}
+
+.grid-contenedor .grid-item .titulos h1{
+    padding: 10px;
+    display: flex;
+    margin-left: 230px;
+    margin-top: 5px; 
+    font-size: 27px;   
+}
+
+.grid-contenedor .grid-item .titulos h3{
+    display: flex;
+    margin-left: 550px;
+    margin-top: 10px;
+    font-size: 17px; 
+    text-align: right;
+}
+.grid-contenedor .grid-item .titulos{
+   display: flex;
+}
+
+.grid-contenedor .grid-item ul {
+    margin-top: 110px;
+    text-align: justify;
+}
+.grid-contenedor .grid-item ul li {
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+    justify-content: space-around;
+    list-style: none;
+    padding: 15px;
+    text-align: right;
+}
+
+.grid-contenedor .grid-item ul li:hover {
+    background: linear-gradient(90deg,rgba(42, 123, 155, 0) 0%, rgba(255, 255, 255, 0.85) 94%, rgba(255, 255, 227, 1) 100%);
+}
+
+.grid-contenedor .grid-item ul li a{
+    margin-left: 25px;
+    text-decoration: none;
+    color: black;
+}
+
+
+.nav{
+    background-image: url(../essets/img/background_3.jpg);
+    grid-area: menu;
+    border-right: 1px rgba(255, 255, 255, 0.5) solid;
+}
+.nav img{
+    width:30px;
+}
+
+.main{
+    margin: 7px;
+    grid-area: main;
+    background-color: rgba(220, 221, 221, 0.5);
+    border: 1px rgba(255, 255, 255, 0.5) solid;
+    
+}
+
+.main h2{
+    padding: 5px;
+    margin: 20px;
+    color: rgb(31, 30, 30);
+    font-size: 20px;
+    filter:none;
+
+}
+.main article{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    flex-wrap: wrap;;
+}
+.main p{
+    width: 90%;
+    text-align: justify;
+    padding: 15px;
+    filter:none;
+}
+
+.footer{
+    background-color: rgba(10, 102, 255, 0.5);
+    grid-area: pie;
+    padding: 2px;
+    text-align: right;
+}
+
+.footer h4{
+margin-right: 15px;
+padding: 3px;
+font-style: normal;
+}
